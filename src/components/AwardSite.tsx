@@ -299,8 +299,8 @@ export function AwardSite() {
           <div className="grid grid-cols-3 gap-3 max-w-xl mx-auto mb-14">
             {[
               { val: '£3.25M', label: 'Biggest deal of the financial year' },
-              { val: '£290K', label: 'Estimated annual saving per NHS trust' },
-              { val: '4', label: 'NHS trusts in active pipeline' },
+              { val: '24', label: 'Public sector opportunities in pipeline for FY27' },
+              { val: '7 AEs', label: 'Supported across NHS, policing, central and local gov' },
             ].map(({ val, label }) => (
               <div
                 key={val}
