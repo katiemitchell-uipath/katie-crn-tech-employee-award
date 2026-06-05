@@ -468,7 +468,7 @@ export function AwardSite() {
                 <p className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: '#34D399' }}>
                   Reusable NHS Proof of Concept
                 </p>
-                <p className="font-bold text-lg mb-3 text-white">NHR E2E Recruitment Automation</p>
+                <p className="font-bold text-lg mb-3 text-white">NHS E2E Recruitment Automation</p>
                 <p className="text-sm leading-relaxed mb-6" style={{ color: '#94A3B8' }}>
                   The piece I'm most proud of is a reusable end-to-end PoC I built for NHS HR recruitment, drawing on my years of experience actually working inside NHS organisations. Because I understand how these organisations operate from the inside, I was able to design something that solves a real problem in a way that is practical to implement and replicable across any trust in the country. The estimated saving per trust is around £290,000 per year after deployment, and we are already in active conversations with four customers about implementing it. At a time when the NHS is managing a 7 million person waiting list and facing enormous financial pressure, helping trusts reduce back office costs so they can reinvest in frontline care is exactly the kind of impact I came into this industry to make.
                 </p>
