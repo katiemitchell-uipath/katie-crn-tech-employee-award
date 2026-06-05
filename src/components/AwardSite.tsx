@@ -299,7 +299,7 @@ export function AwardSite() {
           <div className="grid grid-cols-3 gap-3 max-w-xl mx-auto mb-14">
             {[
               { val: '£3.25M', label: 'Biggest deal of the financial year' },
-              { val: '24', label: 'Public sector opportunities currently in the FY27 pipeline that I am supporting' },
+              { val: '24', label: '24 opportunities currently in the FY27 pipeline that I am supporting' },
               { val: '7 AEs', label: 'Supported across NHS, policing, central and local gov' },
             ].map(({ val, label }) => (
               <div
