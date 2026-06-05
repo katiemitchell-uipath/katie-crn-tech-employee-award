@@ -271,8 +271,8 @@ export function AwardSite() {
               <path d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
             </svg>
             <span className="text-xs font-bold uppercase tracking-widest" style={{ color: '#FBBF24' }}>
-              CRN Women &amp; Diversity in Channel Awards 2026
-</span>
+              CRN Women &amp; Diversity in Channel Awards
+            </span>
           </div>
 
           <p className="text-sm font-semibold uppercase tracking-widest mb-4" style={{ color: '#A78BFA' }}>
@@ -299,8 +299,8 @@ export function AwardSite() {
           <div className="grid grid-cols-3 gap-3 max-w-xl mx-auto mb-14">
             {[
               { val: '£3.25M', label: 'Biggest deal of the financial year' },
-              { val: '24', label: 'opportunities currently in the FY27 pipeline that I am supporting' },
-              { val: '7 AEs', label: 'Supported across NHS, policing, central and local gov' },
+              { val: '£290K', label: 'Estimated annual saving per NHS trust' },
+              { val: '4', label: 'NHS trusts in active pipeline' },
             ].map(({ val, label }) => (
               <div
                 key={val}
@@ -346,7 +346,7 @@ export function AwardSite() {
           <div className="space-y-6">
             <FadeIn delay={0.08}>
               <p className="text-base md:text-lg leading-relaxed" style={{ color: '#94A3B8' }}>
-                As a <span style={{ color: '#fff', fontWeight: 600 }}>Senior Pre-Sales Engineer at UiPath</span>, I support seven Account Executives across UK public sector and private healthcare, helping police forces, NHS trusts, and local and central government organisations find real opportunities to use automation and AI to reduce costs and ultimately make citizen and patient experiences better.
+                As a <span style={{ color: '#fff', fontWeight: 600 }}>Senior Pre-Sales Engineer at UiPath</span>, I support seven Account Executives across UK public sector and private healthcare — helping police forces, NHS trusts, and local and central government organisations find real opportunities to use automation and AI to reduce costs and ultimately make citizen and patient experiences better.
               </p>
             </FadeIn>
 
@@ -374,7 +374,7 @@ export function AwardSite() {
                     </p>
                     <p className="font-bold text-xl mb-3 text-white">SpaMedica · £3,250,365</p>
                     <p className="text-sm leading-relaxed" style={{ color: '#94A3B8' }}>
-                      I joined UiPath in late 2025 and within just a few months helped close the biggest deal of the financial year. A new logo win with SpaMedica, a private eye hospital supporting the NHS, worth £3,250,365. The AE had never had pre-sales support before. My previous experience as a Senior Automation Solution Architect implementing solutions inside NHS organisations meant I could immediately identify the highest-ROI opportunities and speak the client's language, which was instrumental in securing the deal.
+                      Within just a few months of joining UiPath, I helped close a new logo win with SpaMedica, a private eye hospital supporting the NHS. The AE had never had pre-sales support before. My previous experience as a Senior Automation Solution Architect implementing solutions inside NHS organisations meant I could immediately identify the highest-ROI opportunities and speak the client's language — instrumental in securing the deal.
                     </p>
                   </div>
                 </div>
@@ -390,7 +390,7 @@ export function AwardSite() {
                   role: 'RVP Public Sector UKI, UiPath',
                 },
                 {
-                  text: "There's a bit of a void in the UK currently for testing expertise and Katie is filling that void.",
+                  text: "There's a bit of a void in the UK currently for testing expertise and Katie is filling that void. A great example of taking responsibility, upskilling knowledge, and delivering an excellent workshop.",
                   author: 'Ryan Bartlett',
                   role: 'Account Executive, UiPath',
                 },
@@ -441,21 +441,18 @@ export function AwardSite() {
                   Monthly Webinar Series
                 </p>
                 <p className="font-bold text-lg mb-3 text-white">UiPath AI Capabilities for UK Public Sector</p>
-                <p className="text-sm leading-relaxed mb-3" style={{ color: '#94A3B8' }}>
-                  To put this into practice at scale, I launched a monthly webinar series for all UK public sector customers, covering UiPath AI capabilities with live demos. The feedback speaks for itself:
+                <p className="text-sm leading-relaxed mb-5" style={{ color: '#94A3B8' }}>
+                  To put this into practice at scale, I launched a monthly webinar series for all UK public sector customers, covering UiPath AI capabilities with live demos. Customers now genuinely understand products like Agents, Conversational AI, and Intelligent Document Processing — which means they can identify their own use cases, directly accelerating pipeline.
                 </p>
                 <div
-                  className="rounded-xl p-4 mb-5"
+                  className="rounded-xl p-4"
                   style={{ background: 'rgba(255,255,255,0.04)', borderLeft: '3px solid #A78BFA' }}
                 >
                   <p className="text-sm italic leading-relaxed" style={{ color: '#94A3B8' }}>
-                    "It's such a good format with really helpful information that I can understand - keep up the amazing work."
+                    "It's such a good format with really helpful information that I can understand — keep up the amazing work."
                   </p>
-                  <p className="text-xs mt-2 font-semibold" style={{ color: '#A78BFA' }}>— Tricia, RPA Developer, CCS NHS Trust</p>
+                  <p className="text-xs mt-2 font-semibold" style={{ color: '#A78BFA' }}>— Tricia, RPA Developer, NHS Trust</p>
                 </div>
-                <p className="text-sm leading-relaxed" style={{ color: '#94A3B8' }}>
-                  As a result of this webinar series, customers now genuinely understand products like Agents, Conversational AI and Intelligent Document Processing. This means they can identify their own use cases, which directly accelerates pipeline.
-                </p>
               </div>
             </FadeIn>
 
@@ -466,17 +463,17 @@ export function AwardSite() {
                 style={{ background: 'linear-gradient(135deg, rgba(16,185,129,0.08), rgba(20,184,166,0.04))', border: '1px solid rgba(16,185,129,0.2)' }}
               >
                 <p className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: '#34D399' }}>
-                  Reusable NHS Proof of Concept
+                  Flagship PoC · NHS HR Recruitment Automation
                 </p>
-                <p className="font-bold text-lg mb-3 text-white">NHS E2E Recruitment Automation</p>
+                <p className="font-bold text-lg mb-3 text-white">Reusable End-to-End Proof of Concept</p>
                 <p className="text-sm leading-relaxed mb-6" style={{ color: '#94A3B8' }}>
-                  The piece I'm most proud of is a reusable end-to-end PoC I built for NHS HR recruitment, drawing on my years of experience actually working inside NHS organisations. Because I understand how these organisations operate from the inside, I was able to design something that solves a real problem in a way that is practical to implement and replicable across any trust in the country. The estimated saving per trust is around £290,000 per year after deployment, and we are already in active conversations with four customers about implementing it. At a time when the NHS is managing a 7 million person waiting list and facing enormous financial pressure, helping trusts reduce back office costs so they can reinvest in frontline care is exactly the kind of impact I came into this industry to make.
+                  The piece I'm most proud of is a reusable end-to-end PoC I built for NHS HR recruitment, drawing on my years of experience working inside NHS organisations. Because I understand how these organisations operate from the inside, I was able to design something that solves a real problem in a way that is practical to implement and replicable across any trust in the country.
                 </p>
                 <div className="grid grid-cols-3 gap-3">
                   {[
-                    { val: '£290K', label: 'Estimated saving per trust per year after deployment', color: '#34D399' },
-                    { val: '4', label: 'Customers in active conversations about implementing it', color: '#34D399' },
-                    { val: '7M', label: 'People on the NHS waiting list — the urgency', color: '#FBBF24' },
+                    { val: '£290K', label: 'Estimated saving per trust per year', color: '#34D399' },
+                    { val: '4', label: 'NHS trusts in active conversations', color: '#34D399' },
+                    { val: '7M', label: 'NHS patient waiting list — the urgency', color: '#FBBF24' },
                   ].map(({ val, label, color }) => (
                     <div
                       key={val}
@@ -514,7 +511,7 @@ export function AwardSite() {
           <div className="space-y-6">
             <FadeIn delay={0.08}>
               <p className="text-base md:text-lg leading-relaxed" style={{ color: '#94A3B8' }}>
-                I only moved into pre-sales when I joined UiPath in late 2025, and early on I found myself in situations where an AE was pushing a solution I had genuine technical doubts about. As the new person (and the only woman in a team of male AEs!) I struggled to find my voice and speak up.
+                I only moved into pre-sales when I joined UiPath in late 2025, and early on I found myself in situations where an AE was pushing a solution I had genuine technical doubts about. As the new person — and the only woman in a team of male AEs — I struggled to find my voice and speak up.
               </p>
             </FadeIn>
 
@@ -524,11 +521,11 @@ export function AwardSite() {
                 style={{ background: 'linear-gradient(135deg, rgba(248,113,113,0.08), rgba(244,63,94,0.04))', border: '1px solid rgba(248,113,113,0.2)' }}
               >
                 <p className="text-xs font-bold uppercase tracking-widest mb-4" style={{ color: '#F87171' }}>The Lesson</p>
-                <p className="text-sm leading-relaxed mb-4" style={{ color: '#94A3B8' }}>
-                  I said yes when I should have pushed back and a solution was promised to a customer with projected savings I didn't fully believe in. As that customer has moved into delivery, those concerns are becoming evident.
+                <p className="text-lg font-semibold leading-relaxed mb-4 text-white">
+                  "The most valuable thing I bring isn't technical knowledge alone — it's an honest technical perspective, even when that is uncomfortable."
                 </p>
                 <p className="text-sm leading-relaxed" style={{ color: '#94A3B8' }}>
-                  It taught me something I now feel strongly about: the most valuable thing I bring isn't technical knowledge alone, it's an honest technical perspective, even when that is uncomfortable. I've since made it imperative that I name my doubts out loud during qualification, rather than letting them sit quietly.
+                  I said yes when I should have pushed back, and a solution was promised to a customer with projected savings I didn't fully believe in. As that customer has moved into delivery, those concerns are becoming evident. I've since made it imperative that I name my doubts out loud during qualification, rather than letting them sit quietly.
                 </p>
               </div>
             </FadeIn>
@@ -540,7 +537,7 @@ export function AwardSite() {
               >
                 <p className="text-xs font-bold uppercase tracking-widest mb-3" style={{ color: '#C4B5FD' }}>Personal Growth</p>
                 <p className="text-sm md:text-base leading-relaxed" style={{ color: '#94A3B8' }}>
-                  There is also something more personal in it. As a woman in a male-dominated environment, imposter syndrome is real. I constantly question whether I actually know what I was talking about. But being proven right in this situation, as uncomfortable as it was, gave me something I needed, which is{' '}
+                  There is also something more personal in it. As a woman in a male-dominated environment, imposter syndrome is real. I constantly questioned whether I actually knew what I was talking about. But being proven right in this situation — as uncomfortable as it was — gave me something I needed:{' '}
                   <span className="text-white font-semibold">genuine confidence in my own judgement.</span>
                 </p>
               </div>
@@ -569,9 +566,9 @@ export function AwardSite() {
           <div className="space-y-6">
             <FadeIn delay={0.08}>
               <p className="text-base md:text-lg leading-relaxed" style={{ color: '#94A3B8' }}>
-                I'm currently the only female pre-sales engineer in my UK team, so this is something I actively think about and try to do something about.
-                {' '}My strong belief is that <span className="text-white font-semibold">early engagement is everything.</span>{' '}
-                I was lucky enough to study IT at school, which led me to a Computer Science degree and that early exposure shaped everything that followed. It is so much easier to build technical confidence when you're learning in an environment where it's a requirement, not a choice.
+                I'm currently the only female pre-sales engineer in my UK team — so this is something I actively think about and try to do something about. My strong belief is that{' '}
+                <span className="text-white font-semibold">early engagement is everything.</span>{' '}
+                I was lucky enough to study IT at school, which led me to a Computer Science degree and that early exposure shaped everything that followed.
               </p>
             </FadeIn>
 
@@ -588,9 +585,8 @@ export function AwardSite() {
                   </div>
                   <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#F472B6' }}>Women in IT Mentorship</p>
                   <p className="font-bold mb-2 text-white">Monash University Programme</p>
-                  <p className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: '#F472B6' }}>Programme 1</p>
                   <p className="text-sm leading-relaxed" style={{ color: '#94A3B8' }}>
-                    A Women in IT mentorship programme with Monash University, supporting female students to build confidence and plan for their careers.
+                    Supporting female students to build confidence and plan for their careers in technology.
                   </p>
                 </div>
 
@@ -605,9 +601,8 @@ export function AwardSite() {
                   </div>
                   <p className="text-xs font-bold uppercase tracking-widest mb-2" style={{ color: '#A78BFA' }}>STEM Outreach</p>
                   <p className="font-bold mb-2 text-white">Digital Future Thinkers</p>
-                  <p className="text-xs font-bold uppercase tracking-widest mb-1" style={{ color: '#A78BFA' }}>Programme 2</p>
                   <p className="text-sm leading-relaxed" style={{ color: '#94A3B8' }}>
-                    The Digital Future Thinkers programme, where I volunteered with Year 10 students from Liverpool Girls High School, giving them a real picture of what a STEM career looks like and helping them build the skills to thrive in a fast-changing world.
+                    Volunteered with Year 10 students from Liverpool Girls High School — giving them a real picture of what a STEM career looks like.
                   </p>
                 </div>
               </div>
@@ -618,16 +613,17 @@ export function AwardSite() {
                 className="rounded-2xl p-6 md:p-8"
                 style={{ background: 'linear-gradient(135deg, rgba(251,191,36,0.08), rgba(245,158,11,0.04))', border: '1px solid rgba(251,191,36,0.2)' }}
               >
-                <p className="text-sm font-semibold uppercase tracking-widest mb-3" style={{ color: '#FBBF24' }}>Why it matters</p>
-                <p className="text-base md:text-lg leading-relaxed" style={{ color: '#94A3B8' }}>
-                  I'll keep showing up to these types of programmes because representation matters. When a teenage girl sees a woman in a technical role who genuinely loves what she does and doesn't fit the stereotype of what an engineer or developer is supposed to look like, it opens a door in their mind that they might not have known was there.
+                <p className="text-base md:text-lg font-medium leading-relaxed italic text-white">
+                  "When a teenage girl sees a woman in a technical role who genuinely loves what she does and doesn't fit the stereotype of what an engineer or developer is supposed to look like, it opens a door in their mind that they might not have known was there."
                 </p>
+                <p className="text-sm mt-4 font-semibold" style={{ color: '#FBBF24' }}>— Katie</p>
               </div>
             </FadeIn>
 
             <FadeIn delay={0.2}>
               <p className="text-base md:text-lg leading-relaxed" style={{ color: '#94A3B8' }}>
-                Social stereotypes around who belongs in tech are still very real and the best way to break them down is to simply be visible, be passionate, and show up.
+                Social stereotypes around who belongs in tech are still very real. The best way to break them down is to simply be{' '}
+                <span className="text-white font-semibold">visible, passionate, and show up.</span>
               </p>
             </FadeIn>
           </div>
