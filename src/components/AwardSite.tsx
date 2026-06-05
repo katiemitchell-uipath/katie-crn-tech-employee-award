@@ -476,7 +476,7 @@ export function AwardSite() {
                   {[
                     { val: '£290K', label: 'Estimated saving per trust per year after deployment', color: '#34D399' },
                     { val: '4', label: 'Customers in active conversations about implementing it', color: '#34D399' },
-                    { val: '7M', label: 'Person NHS waiting list — the urgency', color: '#FBBF24' },
+                    { val: '7M', label: 'People on the NHS waiting list — the urgency', color: '#FBBF24' },
                   ].map(({ val, label, color }) => (
                     <div
                       key={val}
