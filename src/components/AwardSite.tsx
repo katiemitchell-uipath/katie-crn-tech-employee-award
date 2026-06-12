@@ -1,4 +1,8 @@
 import { useState, useEffect, useRef } from 'react';
+import customerWorkshop from './CustomerWorkshop.jpg';
+import mentorshipProgramme from './MentorshipProgramme.jpg';
+import nhsHrPresentation from './NHSHRPresentation.jpeg';
+import techEdSupport from './TechEdSupport.jpg';
 
 function useInView(threshold = 0.15) {
   const ref = useRef<HTMLDivElement>(null);
@@ -94,9 +98,11 @@ function QuoteCard({ text, author, role }: QuoteCardProps) {
 interface PhotoSlotProps {
   label: string;
   caption: string;
+  src: string;
+  alt: string;
 }
 
-function PhotoSlot({ label, caption }: PhotoSlotProps) {
+function PhotoSlot({ label, caption, src, alt }: PhotoSlotProps) {
   const { ref, inView } = useInView();
   return (
     <div
@@ -108,31 +114,33 @@ function PhotoSlot({ label, caption }: PhotoSlotProps) {
       }}
     >
       <div
-        className="group relative rounded-2xl overflow-hidden flex flex-col items-center justify-center gap-4 cursor-pointer transition-all duration-300"
+        className="group relative rounded-2xl overflow-hidden cursor-pointer transition-all duration-300"
         style={{
           aspectRatio: '4/3',
-          background: 'linear-gradient(135deg, rgba(109,40,217,0.15), rgba(49,46,129,0.1))',
-          border: '2px dashed rgba(139,92,246,0.35)',
+          background: 'rgba(255,255,255,0.05)',
+          border: '1px solid rgba(255,255,255,0.08)',
         }}
         onMouseEnter={e => {
-          (e.currentTarget as HTMLElement).style.borderColor = 'rgba(251,191,36,0.5)';
+          (e.currentTarget as HTMLElement).style.borderColor = 'rgba(251,191,36,0.45)';
         }}
         onMouseLeave={e => {
-          (e.currentTarget as HTMLElement).style.borderColor = 'rgba(139,92,246,0.35)';
+          (e.currentTarget as HTMLElement).style.borderColor = 'rgba(255,255,255,0.08)';
         }}
       >
         <div
-          className="w-16 h-16 rounded-full flex items-center justify-center transition-all duration-300 group-hover:scale-110"
-          style={{ background: 'rgba(255,255,255,0.05)' }}
-        >
-          <svg className="w-8 h-8 transition-colors duration-300" style={{ color: '#6B7280' }} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
-            <path strokeLinecap="round" strokeLinejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
-            <path strokeLinecap="round" strokeLinejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
-          </svg>
-        </div>
-        <div className="text-center px-6">
-          <p className="font-semibold text-sm" style={{ color: 'rgba(255,255,255,0.75)' }}>{label}</p>
-          <p className="text-xs mt-1" style={{ color: '#6B7280' }}>{caption}</p>
+          className="absolute inset-0 transition-transform duration-500 group-hover:scale-105"
+          style={{
+            backgroundImage: `url(${src})`,
+            backgroundPosition: 'center',
+            backgroundSize: 'cover',
+          }}
+          role="img"
+          aria-label={alt}
+        />
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, transparent 35%, rgba(8,6,19,0.9))' }} />
+        <div className="absolute left-0 right-0 bottom-0 p-4">
+          <p className="font-semibold text-sm text-white">{label}</p>
+          <p className="text-xs mt-1" style={{ color: 'rgba(255,255,255,0.65)' }}>{caption}</p>
         </div>
       </div>
     </div>
@@ -643,18 +651,35 @@ export function AwardSite() {
             <div className="mb-10">
               <div className="w-10 h-1 mb-3 rounded-full" style={{ background: '#FBBF24' }} />
               <h2 className="text-xl md:text-2xl font-bold text-white">Photos</h2>
-              <p className="mt-2 text-sm" style={{ color: 'rgba(255,255,255,0.4)' }}>
-                Replace the placeholders below with your own photos
-              </p>
             </div>
           </FadeIn>
 
           <div className="grid grid-cols-2 gap-4">
             {[
-              { label: 'Professional Headshot', caption: 'Add a professional photo of yourself' },
-              { label: 'Customer Workshop', caption: 'Presenting or running a demo at a client site' },
-              { label: 'NHS Demo Day', caption: 'Live proof of concept or demo presentation' },
-              { label: 'Women in IT Event', caption: 'Mentorship programme or STEM outreach activity' },
+              {
+                label: 'Customer Workshop',
+                caption: 'Supporting customers through hands-on automation workshops',
+                src: customerWorkshop,
+                alt: 'Katie at a customer workshop',
+              },
+              {
+                label: 'NHS HR Presentation',
+                caption: 'Presenting the NHS recruitment automation proof of concept',
+                src: nhsHrPresentation,
+                alt: 'Katie presenting NHS recruitment automation',
+              },
+              {
+                label: 'Mentorship Programme',
+                caption: 'Supporting women in technology through mentoring and outreach',
+                src: mentorshipProgramme,
+                alt: 'Online mentorship programme session',
+              },
+              {
+                label: 'Tech Ed Support',
+                caption: 'Working with public sector teams on technical enablement',
+                src: techEdSupport,
+                alt: 'Katie visiting Police Scotland for technical education support',
+              },
             ].map((p) => (
               <PhotoSlot key={p.label} {...p} />
             ))}

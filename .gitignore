@@ -2,5 +2,14 @@
 # Bootstrap marker
 .bootstrap-complete
 
+# Dependencies and local build output
+node_modules/
+dist/
+
+# Local tool caches and logs
+.eslintcache
+vite-dev.log
+vite-dev.err
+
 # UiPath internal files
 .uipath/*
