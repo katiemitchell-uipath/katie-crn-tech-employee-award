@@ -390,7 +390,7 @@ export function AwardSite() {
                   role: 'RVP Public Sector UKI, UiPath',
                 },
                 {
-                  text: "There's a bit of a void in the UK currently for testing expertise and Katie is filling that void. A great example of taking responsibility, upskilling knowledge, and delivering an excellent workshop.",
+                  text: "There's a bit of a void in the UK currently for testing expertise and Katie is filling that void.",
                   author: 'Ryan Bartlett',
                   role: 'Account Executive, UiPath',
                 },
